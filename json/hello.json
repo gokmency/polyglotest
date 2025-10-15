@@ -1,0 +1,7 @@
+{
+  "_comment": "JSON - JavaScript Object Notation for data interchange",
+  "greeting": "Hello from JSON!",
+  "language": "JSON",
+  "purpose": "Data serialization format"
+}
+

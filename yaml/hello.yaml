@@ -1,0 +1,7 @@
+# YAML - A human-readable data serialization language
+
+greeting:
+  message: "Hello from YAML!"
+  language: YAML
+  purpose: Configuration and data serialization
+

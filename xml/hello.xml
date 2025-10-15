@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- XML - eXtensible Markup Language for structured data -->
+<greeting>
+    <message>Hello from XML!</message>
+    <language>XML</language>
+</greeting>
+
